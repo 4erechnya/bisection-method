@@ -80,13 +80,6 @@
 python3 bisection.py
 ```
 
-### C++
-```bash
-g++ -O2 -o bisection bisection.cpp
-./bisection
-```
-
----
 
 ## Структура репозитория
 
