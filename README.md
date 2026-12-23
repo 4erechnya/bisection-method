@@ -85,6 +85,6 @@ python3 bisection.py
 
 ```
 .
-├── bisection.py      # (или bisection.cpp)
+├── bisection.py      
 └── README.md
 ```
